@@ -1,0 +1,10 @@
+node_modules/
+frontend/node_modules/
+subgraph/node_modules/
+artifacts/
+cache/
+frontend/dist/
+.env
+frontend/.env
+subgraph/.env
+npm-debug.log*

@@ -1,0 +1,12 @@
+{
+  "name": "weather-oracle-subgraph",
+  "private": true,
+  "scripts": {
+    "codegen": "graph codegen",
+    "build": "graph build",
+    "deploy": "graph deploy"
+  },
+  "devDependencies": {
+    "@graphprotocol/graph-cli": "latest"
+  }
+}

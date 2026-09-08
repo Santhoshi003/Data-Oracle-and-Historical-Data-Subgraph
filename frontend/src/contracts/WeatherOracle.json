@@ -1,0 +1,34 @@
+{
+  "abi": [
+    {
+      "inputs": [{ "internalType": "string", "name": "city", "type": "string" }],
+      "name": "requestWeather",
+      "outputs": [{ "internalType": "bytes32", "name": "requestId", "type": "bytes32" }],
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        { "indexed": true, "internalType": "bytes32", "name": "requestId", "type": "bytes32" },
+        { "indexed": false, "internalType": "string", "name": "city", "type": "string" },
+        { "indexed": false, "internalType": "int256", "name": "temperature", "type": "int256" },
+        { "indexed": false, "internalType": "string", "name": "description", "type": "string" },
+        { "indexed": false, "internalType": "uint256", "name": "timestamp", "type": "uint256" },
+        { "indexed": true, "internalType": "address", "name": "requester", "type": "address" }
+      ],
+      "name": "WeatherReported",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        { "indexed": true, "internalType": "bytes32", "name": "requestId", "type": "bytes32" },
+        { "indexed": false, "internalType": "string", "name": "city", "type": "string" },
+        { "indexed": true, "internalType": "address", "name": "requester", "type": "address" }
+      ],
+      "name": "WeatherRequested",
+      "type": "event"
+    }
+  ]
+}

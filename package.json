@@ -1,0 +1,19 @@
+{
+  "name": "weather-oracle-subgraph",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node",
+    "deploy": "node scripts/deploy.js",
+    "deploy:local": "npx hardhat run scripts/deploy-local.js --network localhost"
+  },
+  "devDependencies": {
+    "@chainlink/contracts": "^1.2.0",
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@openzeppelin/contracts": "^4.9.0",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.17.0"
+  }
+}
